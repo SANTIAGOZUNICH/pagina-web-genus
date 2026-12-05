@@ -77,6 +77,14 @@
     {
       "source": "/cotizador",
       "destination": "/cotizador.html"
+    },
+    {
+      "source": "/politica-de-privacidad",
+      "destination": "/politica-de-privacidad.html"
+    },
+    {
+      "source": "/eliminacion-de-datos",
+      "destination": "/eliminacion-de-datos.html"
     }
   ]
 }
